@@ -1,5 +1,10 @@
 ### IntelliTrade: Multi-Agent Trading Floor (MCP-powered)
 
+[![Python](https://img.shields.io/badge/Python-3.12+-blue.svg)](https://www.python.org/)
+[![MCP](https://img.shields.io/badge/MCP-enabled-6f42c1.svg)](https://modelcontextprotocol.io/)
+[![SQLite](https://img.shields.io/badge/DB-SQLite-green.svg)](https://www.sqlite.org/)
+[![uv](https://img.shields.io/badge/Runner-uv-000.svg)](https://github.com/astral-sh/uv)
+
 IntelliTrade is a teaching and experimentation project that simulates a small trading floor of autonomous AI traders. Each trader is an agent that periodically researches markets, makes decisions, and executes trades against an on-disk account ledger. Agents access capabilities through Model Context Protocol (MCP) tools and services, including:
 
 - Accounts service for portfolio state and trade execution
@@ -9,6 +14,33 @@ IntelliTrade is a teaching and experimentation project that simulates a small tr
 
 Under the hood, agents coordinate multiple MCP servers over stdio, log traces and events, and store durable state in SQLite.
 
+— If this helps you, please ⭐ the repo!
+
+### Table of Contents
+- Overview
+  - Key Features
+  - Why This Architecture
+  - Project Structure
+  - Deep Architecture Docs
+- Getting Started
+  - Requirements
+  - Environment Variables
+  - Install
+  - Quick Start Matrix
+  - Initialize the Traders
+  - Run the Trading Floor
+- Internals
+  - How Pricing Works
+  - Data Storage
+  - Architecture Diagrams
+  - Logs and Observability
+  - Running Individual Servers (Optional)
+  - Development Notes and Extension Points
+  - Reliability and Failure Modes
+  - Security and Privacy
+  - Performance Considerations
+- Troubleshooting
+- License
 
 ### Key Features
 - Multiple trader personas with distinct strategies
